@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env*.local
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# supabase local
+supabase/.temp/
+
+# debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
